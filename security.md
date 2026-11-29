@@ -203,6 +203,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Assetto Corsa · Updated 2026-11-28 · Shared under the MIT License*
+*Assetto Corsa · Updated 2026-11-29 · Shared under the MIT License*
 
-<!-- updated 2026-11-28 -->
+<!-- updated 2026-11-29 -->
